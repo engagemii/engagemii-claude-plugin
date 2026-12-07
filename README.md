@@ -23,10 +23,10 @@ This plugin connects Claude to the [Engagemii](https://engagemii.com) MCP server
 | `ai_readstream` | Which AI engines are reading company pages right now |
 | `free_kit` | Requests the free fix kit for your own site, emailed after confirmation |
 | `connect_tracker` | Sets up free AI crawler monitoring for your own site |
-| `dataset_sample` | The first 15 rows of the free sample, in the 116 columns of a purchased data file |
+| `dataset_sample` | The first 15 rows of the free sample, in the 117 columns of a purchased data file |
 | `search_companies` | Searches the dataset by industry, state and score range (needs a data API key) |
 | `data_signup` | Creates a free data account, or signs in to one, with just an email address |
-| `data_records` | Pulls full company records, 116 columns, from your purchased quota (needs a data API key) |
+| `data_records` | Pulls full company records, 117 columns, from your purchased quota (needs a data API key) |
 | `data_orders` | Lists the data orders on your account, with download links for ready files |
 | `kit_download` | Gets the files for a fix kit bought before October 2026 |
 
