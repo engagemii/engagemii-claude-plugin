@@ -2,7 +2,9 @@
 
 See how visible any company is to AI answer engines like ChatGPT, Claude, Perplexity and Gemini, right inside Claude.
 
-This plugin connects Claude to the [Engagemii](https://engagemii.com) MCP server. Engagemii scores how well AI engines can find, read and name a company, across an index of more than 81 million companies.
+This plugin connects Claude to the [Engagemii](https://engagemii.com) MCP server. Engagemii scores how well AI engines can find, read and name a company, across an index of more than 82 million companies.
+
+Building an agent? See https://engagemii.com/agents
 
 ## What you can ask
 
@@ -29,6 +31,8 @@ This plugin connects Claude to the [Engagemii](https://engagemii.com) MCP server
 | `data_records` | Pulls full company records, 117 columns, from your purchased quota (needs a data API key) |
 | `data_orders` | Lists the data orders on your account, with download links for ready files |
 | `kit_download` | Gets the files for a fix kit bought before October 2026 |
+| `find_agents` | Finds the businesses that fit a task and the address of each one's own agent |
+| `find_company_agent` | Gets one company's agent: its address, method and a ready-to-send request |
 
 The free tools need no account or API key. Searching the dataset and pulling records need a free data account from [engagemii.com/aeo/data](https://engagemii.com/aeo/data), which `data_signup` can create.
 
