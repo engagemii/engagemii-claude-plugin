@@ -3,9 +3,9 @@ name: ai-visibility
 description: Use when someone asks how visible a company, brand or website is to AI answer engines (ChatGPT, Claude, Perplexity, Gemini, Meta AI), wants a company's AI visibility or AEO score, asks why AI does not recommend their brand, asks which brands AI recommends in a category, or wants to improve their own site for AI search.
 ---
 
-# AI visibility with Engagemii
+# AI visibility with the Engagemii Index
 
-Engagemii scores how well AI answer engines can find, read and name a company, from an index of 85 million companies. The score runs from 0 to 10.
+The Engagemii Index scores how well AI answer engines can find, read and name a company, from an index of 85 million companies. The score runs from 0 to 10.
 
 Pick the tool that fits the question:
 
